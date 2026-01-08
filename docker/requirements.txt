@@ -1,0 +1,16 @@
+# Core
+numpy==1.26.4
+scipy==1.11.4
+matplotlib==3.8.2
+tqdm==4.66.1
+
+# EEG
+mne==1.6.1
+
+# ML
+scikit-learn==1.4.0
+
+# PyTorch (CUDA handled by base image)
+torch==2.7.0
+torchvision==0.22.0
+torchaudio==2.7.0
